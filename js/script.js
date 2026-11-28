@@ -88,7 +88,7 @@ document.getElementById('contactForm').addEventListener('submit', async e => {
   hint.textContent = 'Xabaringiz yuborilmoqda…';
 
   try {
-    const response = await fetch('https://project--d284b598-0fbb-5900-9544-1c93def268c2-dev.lovable.app/api/public/send-telegram-message', {
+    const response = await fetch(https://project--d284b598-0fbb-5900-9544-1c93def268c2.lovable.app/api/public/send-telegram-message, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(payload)
